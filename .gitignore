@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.h5
+*.pkl
+*.p
+.ipynb_checkpoints/
+.DS_Store
+venv/
+myenv/
+*.egg-info/
+dist/
+build/
+.env
+data/
+*.csv
+*.zip
